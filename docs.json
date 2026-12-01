@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Sheest.vn",
   "colors": {
-    "primary": "#5046E5",
-    "light": "#ffffff",
-    "dark": "#101018"
+    "primary": "#D4FF3F",
+    "light": "#FFFFFF",
+    "dark": "#111111"
   },
   "favicon": "/images/logo.svg",
   "navigation": {
